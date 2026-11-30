@@ -6851,6 +6851,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,11,Haparanda kommun,Trafikbrott,1
 2026,11,Haparanda kommun,Trafikolycka,1
 2026,11,Haparanda kommun,Övrigt/oklassificerad,1
+2026,11,Jokkmokks kommun,"Trafikolycka,  vilt",1
 2026,11,Jokkmokks kommun,"Trafikolycka, vilt",1
 2026,11,Kalix kommun,Trafikbrott,2
 2026,11,Kalix kommun,Brand,1
@@ -6877,6 +6878,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,11,Luleå kommun,Trafikbrott,2
 2026,11,Luleå kommun,"Trafikolycka,  vilt",2
 2026,11,Luleå kommun,Övrigt/oklassificerad,2
+2026,11,Luleå kommun,Inbrott,1
 2026,11,Luleå kommun,Ofredande/förargelse,1
 2026,11,Luleå kommun,Trafikolycka,1
 2026,11,"Norrbotten, okänd kommun","Trafikolycka, vilt",8
@@ -6895,7 +6897,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,11,Piteå kommun,"Trafikolycka, vilt",1
 2026,11,Älvsbyns kommun,"Trafikolycka,  vilt",1
 2026,11,Älvsbyns kommun,"Trafikolycka, vilt",1
-2026,11,Överkalix kommun,"Trafikolycka,  vilt",1
+2026,11,Överkalix kommun,"Trafikolycka,  vilt",2
 2026,11,Övertorneå kommun,Olovlig körning,1
 2026,11,Övertorneå kommun,Trafikbrott,1
 2026,11,Övertorneå kommun,"Trafikolycka,  vilt",1

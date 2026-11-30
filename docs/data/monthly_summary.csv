@@ -11293,6 +11293,7 @@ year,month,geography_group,type_original,event_count
 2026,11,Arjeplogs kommun,Trafikolycka,1
 2026,11,Arvidsjaurs kommun,Arbetsplatsolycka,1
 2026,11,Arvidsjaurs kommun,Trafikbrott,1
+2026,11,Arvidsjaurs kommun,"Trafikolycka,  vilt",1
 2026,11,Bodens kommun,Rattfylleri,3
 2026,11,Bodens kommun,Stöld,3
 2026,11,Bodens kommun,Trafikolycka,3
@@ -11300,13 +11301,16 @@ year,month,geography_group,type_original,event_count
 2026,11,Bodens kommun,Bedrägeri,1
 2026,11,Bodens kommun,Inbrott,1
 2026,11,Bodens kommun,Misshandel,1
+2026,11,Bodens kommun,Ofredande/förargelse,1
 2026,11,Bodens kommun,Trafikbrott,1
 2026,11,Bodens kommun,Trafikkontroll,1
 2026,11,Bodens kommun,"Trafikolycka,  smitning från",1
 2026,11,Flera kommuner i Norrbotten,Trafikkontroll,14
-2026,11,Flera kommuner i Norrbotten,Sammanfattning natt,11
+2026,11,Flera kommuner i Norrbotten,Sammanfattning natt,12
 2026,11,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",7
 2026,11,Gällivare kommun,Trafikolycka,3
+2026,11,Gällivare kommun,"Misshandel,  grov",1
+2026,11,Gällivare kommun,Stöld,1
 2026,11,Haparanda kommun,Trafikolycka,2
 2026,11,Haparanda kommun,Misshandel,1
 2026,11,Haparanda kommun,"Trafikolycka,  singel",1
@@ -11324,7 +11328,7 @@ year,month,geography_group,type_original,event_count
 2026,11,Kiruna kommun,Rattfylleri,1
 2026,11,Kiruna kommun,Sammanfattning natt,1
 2026,11,Kiruna kommun,Övrigt,1
-2026,11,Luleå kommun,Trafikolycka,12
+2026,11,Luleå kommun,Trafikolycka,14
 2026,11,Luleå kommun,Fylleri,5
 2026,11,Luleå kommun,Sammanfattning natt,4
 2026,11,Luleå kommun,Trafikbrott,3
@@ -11341,8 +11345,8 @@ year,month,geography_group,type_original,event_count
 2026,11,Pajala kommun,Sammanfattning natt,2
 2026,11,Pajala kommun,Trafikolycka,1
 2026,11,Pajala kommun,Vållande till kroppsskada,1
+2026,11,Piteå kommun,Trafikolycka,3
 2026,11,Piteå kommun,Sammanfattning natt,2
-2026,11,Piteå kommun,Trafikolycka,2
 2026,11,Piteå kommun,Arbetsplatsolycka,1
 2026,11,Piteå kommun,Brand,1
 2026,11,Piteå kommun,Fylleri,1
@@ -11353,3 +11357,4 @@ year,month,geography_group,type_original,event_count
 2026,11,Älvsbyns kommun,Trafikolycka,1
 2026,11,Älvsbyns kommun,"Trafikolycka,  singel",1
 2026,11,Övertorneå kommun,Trafikbrott,2
+2026,11,Övriga Sverige,Trafikolycka,1
