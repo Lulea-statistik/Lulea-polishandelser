@@ -4544,6 +4544,7 @@ year,month,geography_group,type_original,event_count
 2026,11,Okänt delområde,Mord/dråp,1
 2026,11,Okänt delområde,Rattfylleri,2
 2026,11,Okänt delområde,Sammanfattning natt,4
+2026,11,Okänt delområde,Trafikbrott,1
 2026,11,Okänt delområde,Trafikolycka,6
 2026,11,Porsön,Trafikbrott,1
 2026,11,Rutvik,Trafikolycka,1
@@ -4551,3 +4552,5 @@ year,month,geography_group,type_original,event_count
 2026,11,Sunderbyn,Trafikolycka,1
 2026,11,Sörbyarna,Trafikbrott,1
 2026,11,Sörbyarna,Trafikolycka,1
+2026,12,Flera stadsdelar i Luleå,Trafikolycka,1
+2026,12,Råneå,Brand,1

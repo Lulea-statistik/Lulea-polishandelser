@@ -11331,7 +11331,7 @@ year,month,geography_group,type_original,event_count
 2026,11,Luleå kommun,Trafikolycka,14
 2026,11,Luleå kommun,Fylleri,5
 2026,11,Luleå kommun,Sammanfattning natt,4
-2026,11,Luleå kommun,Trafikbrott,3
+2026,11,Luleå kommun,Trafikbrott,4
 2026,11,Luleå kommun,Arbetsplatsolycka,2
 2026,11,Luleå kommun,Rattfylleri,2
 2026,11,Luleå kommun,Brand,1
@@ -11358,3 +11358,8 @@ year,month,geography_group,type_original,event_count
 2026,11,Älvsbyns kommun,"Trafikolycka,  singel",1
 2026,11,Övertorneå kommun,Trafikbrott,2
 2026,11,Övriga Sverige,Trafikolycka,1
+2026,12,Flera kommuner i Norrbotten,Sammanfattning dag,1
+2026,12,Flera kommuner i Norrbotten,Trafikkontroll,1
+2026,12,Haparanda kommun,Trafikolycka,1
+2026,12,Luleå kommun,Brand,1
+2026,12,Luleå kommun,Trafikolycka,1

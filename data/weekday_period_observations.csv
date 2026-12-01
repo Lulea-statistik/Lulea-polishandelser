@@ -13750,7 +13750,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Bodens kommun,Händelse,,Trafikbrott,5,0,2
 2026,Bodens kommun,Händelse,,Trafikbrott,6,0,1
 2026,Bodens kommun,Händelse,,Trafikkontroll,0,0,5
-2026,Bodens kommun,Händelse,,Trafikkontroll,1,0,2
+2026,Bodens kommun,Händelse,,Trafikkontroll,1,0,3
 2026,Bodens kommun,Händelse,,Trafikkontroll,2,0,3
 2026,Bodens kommun,Händelse,,Trafikkontroll,3,0,2
 2026,Bodens kommun,Händelse,,Trafikkontroll,4,0,5
@@ -13828,7 +13828,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,1,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,5,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,0,0,44
-2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,1,0,35
+2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,1,0,36
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,2,0,36
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,3,0,34
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,4,0,35
@@ -13960,6 +13960,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Haparanda kommun,Händelse,,Trafikbrott,1,0,1
 2026,Haparanda kommun,Händelse,,Trafikbrott,2,0,1
 2026,Haparanda kommun,Händelse,,Trafikolycka,0,0,1
+2026,Haparanda kommun,Händelse,,Trafikolycka,1,0,1
 2026,Haparanda kommun,Händelse,,Trafikolycka,2,0,2
 2026,Haparanda kommun,Händelse,,Trafikolycka,3,0,1
 2026,Haparanda kommun,Händelse,,Trafikolycka,4,0,3
@@ -14232,7 +14233,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Kiruna kommun,Händelse,Natt,Skadegörelse,5,1,1
 2026,Kiruna kommun,Händelse,Natt,Skadegörelse,6,1,4
 2026,Kiruna kommun,Händelse,Natt,Trafikbrott,0,1,1
-2026,Kiruna kommun,Händelse,Natt,Trafikbrott,1,1,1
+2026,Kiruna kommun,Händelse,Natt,Trafikbrott,1,1,2
 2026,Kiruna kommun,Händelse,Natt,Trafikbrott,2,1,2
 2026,Kiruna kommun,Händelse,Natt,Trafikbrott,3,1,5
 2026,Kiruna kommun,Händelse,Natt,Trafikbrott,5,1,12
@@ -14269,7 +14270,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Bedrägeri,1,0,1
 2026,Luleå kommun,Händelse,,Bedrägeri,4,0,1
 2026,Luleå kommun,Händelse,,Brand,0,0,2
-2026,Luleå kommun,Händelse,,Brand,1,0,1
+2026,Luleå kommun,Händelse,,Brand,1,0,2
 2026,Luleå kommun,Händelse,,Brand,2,0,4
 2026,Luleå kommun,Händelse,,Brand,3,0,3
 2026,Luleå kommun,Händelse,,Brand,4,0,4
@@ -14348,7 +14349,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Stöld,6,0,1
 2026,Luleå kommun,Händelse,,Stöld/inbrott,0,0,1
 2026,Luleå kommun,Händelse,,Stöld/inbrott,3,0,1
-2026,Luleå kommun,Händelse,,Trafikbrott,0,0,5
+2026,Luleå kommun,Händelse,,Trafikbrott,0,0,6
 2026,Luleå kommun,Händelse,,Trafikbrott,1,0,7
 2026,Luleå kommun,Händelse,,Trafikbrott,3,0,3
 2026,Luleå kommun,Händelse,,Trafikhinder,1,0,1
@@ -14361,7 +14362,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Trafikkontroll,5,0,1
 2026,Luleå kommun,Händelse,,Trafikkontroll,6,0,2
 2026,Luleå kommun,Händelse,,Trafikolycka,0,0,15
-2026,Luleå kommun,Händelse,,Trafikolycka,1,0,12
+2026,Luleå kommun,Händelse,,Trafikolycka,1,0,13
 2026,Luleå kommun,Händelse,,Trafikolycka,2,0,15
 2026,Luleå kommun,Händelse,,Trafikolycka,3,0,13
 2026,Luleå kommun,Händelse,,Trafikolycka,4,0,10
