@@ -1,0 +1,15 @@
+/* Shared masthead, based on the Statistics page. */
+header.site-header{background:#fff;border-bottom:1px solid #d9e0e7;color:#16202a;box-shadow:none}
+header.site-header .masthead-wrap{box-sizing:border-box;max-width:1180px;margin:auto;padding:28px 22px 24px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:normal}
+header.site-header .masthead-top{display:flex;justify-content:space-between;gap:24px;align-items:center}
+header.site-header .masthead-brand{display:flex;align-items:center;gap:14px;min-width:0}
+header.site-header .masthead-logo{height:54px;width:auto;max-width:72px;flex:0 0 auto;display:block;object-fit:contain}
+header.site-header .masthead-text{min-width:0}
+header.site-header h1.masthead-title{margin:0;font:700 2rem/1.15 'protipo',Inter,system-ui,sans-serif}
+header.site-header .masthead-subtitle{margin-top:7px;color:#66717d;font-size:1rem;line-height:normal}
+header.site-header .masthead-nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0;flex:0 0 auto}
+header.site-header .masthead-nav a{color:#0b5cab;text-decoration:none;font-family:'protipo',Inter,system-ui,sans-serif;font-size:1rem;font-weight:650;line-height:normal;padding:9px 12px;border-radius:9px;white-space:nowrap}
+header.site-header .masthead-nav a:hover{background:#eef4fa}
+header.site-header .masthead-nav a[aria-current="page"]{background:#e7f0f9}
+@media(max-width:850px){header.site-header .masthead-top{flex-wrap:wrap;align-items:flex-start;gap:14px}header.site-header .masthead-logo{height:48px;max-width:64px}header.site-header .masthead-nav{flex:0 1 auto}}
+@media(max-width:520px){header.site-header h1.masthead-title{font-size:1.55rem}header.site-header .masthead-wrap{padding:20px 16px}header.site-header .masthead-nav a{padding:7px 9px}}

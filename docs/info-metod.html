@@ -88,25 +88,28 @@ button,input,select,textarea,table{font-family:var(--font-body)}
 .flow-branchlabel{font-weight:700;font-size:.85rem;text-align:center;color:#324356}
 @media(max-width:650px){.flow-split{grid-template-columns:1fr}.flow-branch{border-left:2px solid #9aa4b2;border-top:none}.flow-branch .flow-node{min-height:0}}
 </style>
+<link rel="stylesheet" href="site-header.css?v=1">
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="topbar">
-      <div class="brand">
-        <img class="brandLogo" src="https://lulea-statistik.github.io/BR-brottsstatistik/lulea-kommun-mark.png?v=3" alt="Luleå Statistik">
-        <div class="brandText">
-          <h1>Info & metod</h1>
-          <div class="subtitle">Hur materialet ska förstås, vad det kan visa och hur statistiken tas fram</div>
+<header class="site-header">
+  <div class="masthead-wrap">
+    <div class="masthead-top">
+      <div class="masthead-brand">
+        <img class="masthead-logo" src="https://lulea-statistik.github.io/BR-brottsstatistik/lulea-kommun-mark.png?v=3" alt="Luleå kommun">
+        <div class="masthead-text">
+          <h1 class="masthead-title">Luleå polishändelser</h1>
+          <div class="masthead-subtitle">Hur materialet ska förstås, vad det kan visa och hur statistiken tas fram</div>
         </div>
       </div>
-      <nav aria-label="Huvudmeny">
-        <a href="./">Statistik</a>
-        <a href="lulea.html">Luleå</a>
-        <a href="textanalys.html">Textanalys</a><a href="info-metod.html" aria-current="page">Info & metod</a>
+      <nav class="masthead-nav" aria-label="Huvudmeny">
+          <a href="./">Statistik</a>
+          <a href="lulea.html">Luleå</a>
+          <a href="textanalys.html">Textanalys</a>
+          <a href="info-metod.html" aria-current="page">Info &amp; metod</a>
       </nav>
     </div>
   </div>
+  
 </header>
 
 <main class="wrap">
