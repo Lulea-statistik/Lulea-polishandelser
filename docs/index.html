@@ -94,7 +94,7 @@
     .intro h2{margin:0 0 7px;font-size:1.08rem}
     .intro p{margin:0;color:#35414d}
     .intro a{color:var(--blue)}
-    .filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+    .filters{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.15fr) minmax(0,.65fr) minmax(0,.85fr) minmax(0,1.15fr) minmax(0,1.2fr);gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
     label{display:block;font-size:.82rem;font-weight:600;color:var(--muted);margin-bottom:6px}
     select{width:100%;padding:9px 10px;border:1px solid #b8c2cc;border-radius:8px;background:#fff;font:inherit}
     .native-type-select{display:none}
@@ -115,6 +115,9 @@
     .sticky-summary .kpis{margin:10px 0 8px}
     .sticky-summary .kpis .card{padding:10px 14px}
     .sticky-summary .kpi-value{font-size:1.45rem;margin-top:3px}
+    .filters>div{min-width:0}
+    .filters select{box-sizing:border-box;min-width:0}
+    .filters .type-menu{left:auto;right:0}
     @media(max-width:850px){.sticky-summary{position:static;box-shadow:none;padding:0}.sticky-summary .kpis{margin:18px 0}}
     .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
     .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
@@ -149,15 +152,18 @@
     @media(max-width:700px){.summary-metrics{grid-template-columns:1fr}}
     .foot{font-size:.87rem;color:var(--muted);margin-top:22px;line-height:1.5}
     .status{padding:16px;background:#fff;border:1px solid var(--line);border-radius:10px}
+    .filters>div{min-width:0}
+    .filters select{box-sizing:border-box;min-width:0}
+    .filters .type-menu{left:auto;right:0}
     @media(max-width:850px){
       .topbar{align-items:flex-start}
       .brandLogo{height:48px;width:auto;max-width:64px}
-      .filters{grid-template-columns:1fr}
+      .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
       .kpis{grid-template-columns:repeat(2,1fr)}
       .grid2{grid-template-columns:1fr}
       .comparison-controls{grid-template-columns:1fr}
     }
-    @media(max-width:520px){.kpis{grid-template-columns:1fr}}
+    @media(max-width:520px){.filters{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}}
     /* Diskret bildvisarläge: centrerad dialog i stället för webbläsarens helskärm. */
     .chartbox,.comparison-chartbox,.other-chartbox{position:relative;min-width:0;width:100%}
     .chart-heading-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.chart-heading-row>h2,.chart-heading-row>h3{margin:0;min-width:0}.chart-heading-row .chart-focus-button{flex:0 0 30px}.chart-focus-button{position:static;z-index:5;width:30px;height:30px;display:grid;place-items:center;border:1px solid #d9e0e7;background:rgba(255,255,255,.94);color:#52606d;border-radius:7px;cursor:pointer;padding:0}
@@ -226,6 +232,7 @@ button,input,select,textarea,table{font-family:var(--font-body)}
         <label for="year">År</label>
         <select id="year"></select>
       </div>
+      <div><label for="month">Månad</label><select id="month"><option value="Alla">Alla</option><option value="1">Januari</option><option value="2">Februari</option><option value="3">Mars</option><option value="4">April</option><option value="5">Maj</option><option value="6">Juni</option><option value="7">Juli</option><option value="8">Augusti</option><option value="9">September</option><option value="10">Oktober</option><option value="11">November</option><option value="12">December</option></select></div>
       <div>
         <label for="categoryMode">Kategorisering</label>
         <select id="categoryMode">
@@ -470,6 +477,7 @@ function groupSum(data,key){
   return [...m.entries()];
 }
 function selected(id){return document.getElementById(id).value}
+function monthMatches(row){const m=selected('month');return m==='Alla'||Number(row.month||(row.date||'').slice(5,7))===Number(m);}
 function activeSeries(){
  const mode=selected("seriesMode");
  const base=mode==="original"?rows:expandedRows;
@@ -493,7 +501,7 @@ function filtExpanded(ignoreGeo=false, ignoreType=false){
   const g=selected('geo'), y=selected('year'), t=selected('type'), field=typeField();
   return activeSeries().filter(r=>
     (ignoreGeo || geographyMatches(r,g)) &&
-    (y==='Alla'||r.year===y) &&
+    (y==='Alla'||r.year===y) && monthMatches(r) &&
     (ignoreType || t==='Alla'||r[field]===t)
   );
 }
@@ -501,7 +509,7 @@ function filt(ignoreGeo=false){
   const g=selected('geo'), y=selected('year'), t=selected('type'), field=typeField();
   return rows.filter(r=>
     (ignoreGeo || geographyMatches(r,g)) &&
-    (y==='Alla'||r.year===y) &&
+    (y==='Alla'||r.year===y) && monthMatches(r) &&
     (t==='Alla'||r[field]===t)
   );
 }
@@ -646,7 +654,7 @@ function chartReplace(oldChart,ctx,config){
 }
 function updateTypeShareChart(){
   const g=selected('geo');
-  const data=activeSeries().filter(r=>geographyMatches(r,g));
+  const data=activeSeries().filter(r=>geographyMatches(r,g)&&monthMatches(r));
   const grandTotal=sum(data);
   const field=typeField();
   const allTypeTotals=groupSum(data,field)
@@ -749,10 +757,10 @@ function updateUnknownNorrbottenChart(){
   // Kommunpar kan inte härledas utan vidare för expanderade underhändelser.
   const totals=new Map(names.map(name=>[name,0]));
   for(const r of rows){
-    if(!totals.has(r.geography_group)||(year!=='Alla'&&r.year!==year))continue;
+    if(!totals.has(r.geography_group)||(year!=='Alla'&&r.year!==year)||!monthMatches(r))continue;
     totals.set(r.geography_group,totals.get(r.geography_group)+(+r.event_count||0));
   }
-  const norrbottenTotal=rows.filter(r=>year==='Alla'||r.year===year)
+  const norrbottenTotal=rows.filter(r=>(year==='Alla'||r.year===year)&&monthMatches(r))
     .reduce((sum,r)=>sum+(+r.event_count||0),0);
   const unknownTotal=totals.get(names[0])||0;
   const share=norrbottenTotal?100*unknownTotal/norrbottenTotal:0;
@@ -763,7 +771,7 @@ function updateUnknownNorrbottenChart(){
       share.toLocaleString('sv-SE',{maximumFractionDigits:1})+
       ' %) har geografikategorin Norrbotten, okänd kommun under vald tidsperiod.'
     : 'Inga publicerade händelser finns i den valda tidsperioden.';
-  const pairRows=municipalityPairRows.filter(r=>year==='Alla'||r.year===year);
+  const pairRows=municipalityPairRows.filter(r=>(year==='Alla'||r.year===year)&&monthMatches(r));
   const groups=new Map(),members=new Map();
   for(const r of pairRows){
     const key=r.municipality_combination;
@@ -781,7 +789,7 @@ function updateUnknownNorrbottenChart(){
     segments.push({name,count:accepted,color:mixedMunicipalityColor(members.get(name)||[])});
     remaining-=accepted;
   }
-  if(remaining>0)segments.push({name:'Fler än två / otydlig kombination',count:remaining,color:'#a3a3a3'});
+  if(remaining>0)segments.push({name:selected('month')==='Alla'?'Fler än två / otydlig kombination':'Kommunpar ej tillgängliga per månad',count:remaining,color:'#a3a3a3'});
   // If the pair file has not been published yet, show the full gray bar.
   const datasets=[
     {label:names[0],data:[totals.get(names[0]),0,0],backgroundColor:'#7298bd',stack:'geo'},
@@ -789,7 +797,7 @@ function updateUnknownNorrbottenChart(){
     {label:names[2],data:[0,0,totals.get(names[2])],backgroundColor:'#91aba5',stack:'geo'}
   ];
   const status=document.getElementById('municipalityPairsStatus');
-  if(status)status.textContent=municipalityPairRows.length?
+  if(status)status.textContent=selected('month')!=='Alla'?'Kommunpar finns endast per år. Mittenstapeln visar månadens total utan uppdelning.':municipalityPairRows.length?
     'Den uppdelade stapeln visar '+segments.length+' delgrupper. Summa: '+fmt.format(multiTotal)+' publiceringar.' :
     'Kommunparsfilen väntar på publicering. Mittenstapeln visas tills vidare som oidentifierad.';
   unknownNorrbottenChart=chartReplace(unknownNorrbottenChart,canvas,{
@@ -805,7 +813,7 @@ function updateOtherBreakdownChart(){
   const canvas=document.getElementById('otherBreakdownChart');
   if(!canvas)return;
   const g=selected('geo');
-  const data=activeSeries().filter(r=>geographyMatches(r,g));
+  const data=activeSeries().filter(r=>geographyMatches(r,g)&&monthMatches(r));
   const field=typeField();
   const grandTotal=sum(data);
   const totals=groupSum(data,field).sort((a,b)=>b[1]-a[1]);
@@ -848,7 +856,7 @@ function filteredSummaryRows(source=summaryRows){
     }))
     .filter(r=>
       geographyMatches(r,g) &&
-      (y==='Alla'||r.year===y) &&
+      (y==='Alla'||r.year===y) && monthMatches(r) &&
       (t==='Alla'||r.display_type===t)
     );
 }
@@ -983,7 +991,7 @@ function updateAreaComparisonChart(){
   const year=selected('year');
   const field=typeField();
   const areaData=area=>{
-    const data=comparisonAreaRows(area).filter(r=>year==='Alla'||r.year===year);
+    const data=comparisonAreaRows(area).filter(r=>(year==='Alla'||r.year===year)&&monthMatches(r));
     const total=sum(data);
     const counts=new Map(groupSum(data,field));
     return {data,total,counts};
@@ -1078,7 +1086,7 @@ function filteredQuietSummaryRows(){
   const g=selected('geo'), y=selected('year');
   return quietSummaryRows.filter(r=>
     geographyMatches(r,g) &&
-    (y==='Alla'||r.year===y)
+    (y==='Alla'||r.year===y)&&monthMatches(r)
   );
 }
 
@@ -1127,7 +1135,7 @@ function updateCalendarPeriod(){
   if(!target||!info)return;
   const geo=selected('geo'),year=selected('year');
   const data=calendarPeriodRows.filter(r=>
-    geographyMatches(r,geo)&&(year==='Alla'||r.year===year));
+    geographyMatches(r,geo)&&(year==='Alla'||r.year===year)&&monthMatches(r));
   const periods=['Eftermiddag','Kväll','Kväll/natt','Natt'];
   const days=['Mån','Tis','Ons','Tor','Fre','Lör','Sön'];
   const records=periods.flatMap(period=>days.map((day,i)=>{
@@ -1157,6 +1165,7 @@ function updateWeekdayPeriod(){
   const grid=document.getElementById('weekdayHeatmap');
   const coverage=document.getElementById('weekdayCoverage');
   if(!grid||!coverage)return;
+  if(selected('month')!=='Alla'){grid.replaceChildren();coverage.textContent='Veckodag och tidsperiod: underlaget är årsaggregerat och kan inte filtreras per månad. Välj Alla månader för att visa diagrammet.';return;}
   const geo=selected('geo'), year=selected('year'), type=selected('type'), field=typeField();
   const candidates=weekdayPeriodRows.filter(r=>
     geographyMatches(r,geo)&&
@@ -1251,7 +1260,7 @@ function update(){
   });
   calendarMonthChart=chartReplace(calendarMonthChart,document.getElementById('calendarMonthChart'),{
     type:'bar',
-    data:{labels:monthNames,datasets:[{label:'Antal',data:calendarTotals}]},
+    data:{labels:monthNames.filter((_,i)=>selected('month')==='Alla'||Number(selected('month'))===i+1),datasets:[{label:'Antal',data:calendarTotals.filter((_,i)=>selected('month')==='Alla'||Number(selected('month'))===i+1)}]},
     options:{responsive:true,maintainAspectRatio:false,
       plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>'Antal händelser: '+fmt.format(ctx.parsed.y),afterLabel:ctx=>'Andel: '+(total?(100*ctx.parsed.y/total).toLocaleString('sv-SE',{maximumFractionDigits:1}):'0')+' %'}}},
       scales:{y:{beginAtZero:true,title:{display:true,text:'Antal händelser'}}}
@@ -1260,7 +1269,7 @@ function update(){
 
   const dg=(Object.hasOwn(LOCAL_POLICE_AREAS,selected("geo"))?activeSeries().filter(r=>geographyMatches(r,selected("geo"))):activeSeries()).filter(r=>{
     const y=selected('year'),t=selected('type'),field=typeField();
-    return (y==='Alla'||r.year===y)&&(t==='Alla'||r[field]===t);
+    return (y==='Alla'||r.year===y)&&monthMatches(r)&&(t==='Alla'||r[field]===t);
   });
   const geos=groupSum(dg,'geography_group').sort((a,b)=>b[1]-a[1]);
   const geographyTotal=geos.reduce((sum,[,count])=>sum+count,0);
@@ -1317,7 +1326,7 @@ Promise.all([
     fillSelect('year',years,'Alla');
     refreshTypeSelector('Alla');
     fillComparisonAreas();
-    ['geo','year','type'].forEach(id=>document.getElementById(id).addEventListener('change',update));
+    ['geo','year','month','type'].forEach(id=>document.getElementById(id).addEventListener('change',update));
     document.getElementById('seriesMode').addEventListener('change',()=>{refreshTypeSelector('Alla');update();});
     document.getElementById('categoryMode').addEventListener('change',()=>{
       refreshTypeSelector('Alla');
