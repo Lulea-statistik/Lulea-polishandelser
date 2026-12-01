@@ -24,9 +24,28 @@ select{width:100%;font:inherit;padding:10px;border:1px solid #b8c2cc;border-radi
 .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}.grid .panel{min-width:0}
 .chart{height:350px}canvas{max-width:100%}.muted{font-size:.85rem;color:var(--muted)}
 @media(max-width:760px){.grid,.filters,.kpis{grid-template-columns:1fr}}
-</style></head><body>
-<header><div class="wrap top"><div class="brand"><img src="https://lulea-statistik.github.io/BR-brottsstatistik/lulea-kommun-mark.png?v=3" alt="Luleå Statistik"><div><h1>Luleå</h1><p class="sub">Polishändelser efter stadsdel och delområde i Luleå kommun</p></div></div>
-<nav aria-label="Huvudmeny"><a href="./">Statistik</a><a href="lulea.html" aria-current="page">Luleå</a><a href="textanalys.html">Textanalys</a><a href="info-metod.html">Info &amp; metod</a></nav></div></header>
+</style><link rel="stylesheet" href="site-header.css?v=1">
+</head><body>
+<header class="site-header">
+  <div class="masthead-wrap">
+    <div class="masthead-top">
+      <div class="masthead-brand">
+        <img class="masthead-logo" src="https://lulea-statistik.github.io/BR-brottsstatistik/lulea-kommun-mark.png?v=3" alt="Luleå kommun">
+        <div class="masthead-text">
+          <h1 class="masthead-title">Luleå polishändelser</h1>
+          <div class="masthead-subtitle">Polishändelser efter stadsdel och delområde i Luleå kommun</div>
+        </div>
+      </div>
+      <nav class="masthead-nav" aria-label="Huvudmeny">
+          <a href="./">Statistik</a>
+          <a href="lulea.html" aria-current="page">Luleå</a>
+          <a href="textanalys.html">Textanalys</a>
+          <a href="info-metod.html">Info &amp; metod</a>
+      </nav>
+    </div>
+  </div>
+  
+</header>
 <main class="wrap">
 <div class="notice"><strong>Viktigt:</strong> Materialet visar bara händelser som Polisen valt att publicera, inte officiell brottsstatistik. Stadsdelskopplingen är en försiktig tolkning av publicerade platsfält, inte en geokodad adresspunkt eller ett bekräftat brottsläge.</div>
 <section class="panel"><h2>Polishändelser i Luleås delområden</h2><p>Välj <strong>Hela Luleå</strong> eller ett delområde. Osäkra platsangivelser tilldelas <strong>Okänt delområde</strong>, men ingår i kommunens totala antal. Endast händelser som är registrerade på Luleå kommun ingår. Välj dataserie och geografiskt område. Väggeografi samlar preliminära vägreferenser som E4, väg 94 och väg 97. Att en väg nämns är inte i sig bevis för att händelsen kan knytas till en viss stadsdel eller att vägen har verifierats gå genom flera stadsdelar. Väguppgifterna bygger tills vidare på preliminärt klassificerade träffar och betyder inte att händelsen kan knytas till en exakt stadsdel. I den expanderade serien klassificeras varje identifierad underhändelse utifrån sina egna platsuppgifter, inte hela sammanfattningens plats.</p></section>
