@@ -7378,3 +7378,8 @@ date,year,weekday,geography_group,period,event_count,quiet_count,status
 2026-12-01,2026,1,Kiruna kommun,Natt,1,0,Händelse
 2026-12-03,2026,3,Bodens kommun,Natt,1,0,Händelse
 2026-12-03,2026,3,Jokkmokks kommun,Natt,1,0,Händelse
+2026-12-04,2026,4,Arvidsjaurs kommun,Natt,1,0,Händelse
+2026-12-04,2026,4,Gällivare kommun,Natt,1,0,Händelse
+2026-12-05,2026,5,Bodens kommun,Natt,1,0,Händelse
+2026-12-05,2026,5,Kiruna kommun,Natt,2,0,Händelse
+2026-12-05,2026,5,Luleå kommun,Natt,1,0,Händelse
