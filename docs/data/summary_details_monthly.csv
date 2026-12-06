@@ -6902,7 +6902,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,11,Övertorneå kommun,Trafikbrott,1
 2026,11,Övertorneå kommun,"Trafikolycka,  vilt",1
 2026,12,Arvidsjaurs kommun,Trafikkontroll,1
-2026,12,Bodens kommun,Misshandel,1
+2026,12,Bodens kommun,Misshandel,2
 2026,12,Bodens kommun,Rattfylleri,1
 2026,12,Bodens kommun,Trafikkontroll,1
 2026,12,Bodens kommun,"Trafikolycka,  vilt",1
@@ -6913,11 +6913,13 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Haparanda kommun,Olovlig körning,1
 2026,12,Jokkmokks kommun,Trafikbrott,1
 2026,12,Kalix kommun,Trafikkontroll,1
+2026,12,Kalix kommun,"Trafikolycka,  vilt",1
 2026,12,Kiruna kommun,Brand,1
 2026,12,Kiruna kommun,Rattfylleri,1
 2026,12,Kiruna kommun,Trafikbrott,1
 2026,12,Luleå kommun,Övrigt/oklassificerad,2
 2026,12,Luleå kommun,Narkotikabrott,1
 2026,12,Luleå kommun,Olovlig körning,1
+2026,12,Luleå kommun,Rattfylleri,1
 2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",6
 2026,12,Piteå kommun,Rattfylleri,1
