@@ -13674,7 +13674,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Arvidsjaurs kommun,Händelse,,Trafikkontroll,1,0,2
 2026,Arvidsjaurs kommun,Händelse,,Trafikkontroll,6,0,1
 2026,Arvidsjaurs kommun,Händelse,,Trafikolycka,0,0,1
-2026,Arvidsjaurs kommun,Händelse,,Trafikolycka,1,0,1
+2026,Arvidsjaurs kommun,Händelse,,Trafikolycka,1,0,2
 2026,Arvidsjaurs kommun,Händelse,,Trafikolycka,2,0,1
 2026,Arvidsjaurs kommun,Händelse,,Trafikolycka,3,0,2
 2026,Arvidsjaurs kommun,Händelse,,Trafikolycka,5,0,2
@@ -13831,8 +13831,8 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,1,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,5,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,0,0,46
-2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,1,0,37
-2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,2,0,37
+2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,1,0,38
+2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,2,0,38
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,3,0,35
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,4,0,35
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,5,0,25
@@ -14017,6 +14017,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Jokkmokks kommun,Händelse,,Trafikolycka,3,0,1
 2026,Jokkmokks kommun,Händelse,,Trafikolycka,4,0,1
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka,  vilt",0,0,1
+2026,Jokkmokks kommun,Händelse,,"Trafikolycka,  vilt",2,0,1
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka,  vilt",4,0,1
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka, vilt",0,0,2
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka, vilt",1,0,1
@@ -14040,7 +14041,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Kalix kommun,Händelse,,Arbetsplatsolycka,4,0,1
 2026,Kalix kommun,Händelse,,Bedrägeri,0,0,1
 2026,Kalix kommun,Händelse,,Bedrägeri,2,0,1
-2026,Kalix kommun,Händelse,,Brand,2,0,1
+2026,Kalix kommun,Händelse,,Brand,2,0,2
 2026,Kalix kommun,Händelse,,Brand,3,0,1
 2026,Kalix kommun,Händelse,,Brand,5,0,1
 2026,Kalix kommun,Händelse,,Fylleri,4,0,1
@@ -14336,14 +14337,14 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Ordningslagen,6,0,1
 2026,Luleå kommun,Händelse,,Rattfylleri,0,0,1
 2026,Luleå kommun,Händelse,,Rattfylleri,1,0,4
-2026,Luleå kommun,Händelse,,Rattfylleri,2,0,4
+2026,Luleå kommun,Händelse,,Rattfylleri,2,0,5
 2026,Luleå kommun,Händelse,,Rattfylleri,4,0,2
 2026,Luleå kommun,Händelse,,Rattfylleri,5,0,1
 2026,Luleå kommun,Händelse,,Rattfylleri,6,0,3
 2026,Luleå kommun,Händelse,,Rån,5,0,1
 2026,Luleå kommun,Händelse,,Sabotage mot blåljusverksamhet,3,0,1
 2026,Luleå kommun,Händelse,,Sexualbrott,0,0,1
-2026,Luleå kommun,Händelse,,Skadegörelse,2,0,1
+2026,Luleå kommun,Händelse,,Skadegörelse,2,0,2
 2026,Luleå kommun,Händelse,,Skadegörelse,3,0,1
 2026,Luleå kommun,Händelse,,Skadegörelse,4,0,2
 2026,Luleå kommun,Händelse,,Skadegörelse,5,0,1
@@ -14366,7 +14367,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Trafikhinder,2,0,1
 2026,Luleå kommun,Händelse,,Trafikkontroll,0,0,3
 2026,Luleå kommun,Händelse,,Trafikkontroll,1,0,1
-2026,Luleå kommun,Händelse,,Trafikkontroll,2,0,6
+2026,Luleå kommun,Händelse,,Trafikkontroll,2,0,7
 2026,Luleå kommun,Händelse,,Trafikkontroll,3,0,3
 2026,Luleå kommun,Händelse,,Trafikkontroll,4,0,6
 2026,Luleå kommun,Händelse,,Trafikkontroll,5,0,1
@@ -14424,7 +14425,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,Natt,Inbrott,3,1,1
 2026,Luleå kommun,Händelse,Natt,Inbrott,4,1,2
 2026,Luleå kommun,Händelse,Natt,Knivlagen,1,1,1
-2026,Luleå kommun,Händelse,Natt,Knivlagen,2,1,2
+2026,Luleå kommun,Händelse,Natt,Knivlagen,2,1,3
 2026,Luleå kommun,Händelse,Natt,Knivlagen,4,1,1
 2026,Luleå kommun,Händelse,Natt,Knivlagen,5,1,2
 2026,Luleå kommun,Händelse,Natt,Knivlagen,6,1,1
