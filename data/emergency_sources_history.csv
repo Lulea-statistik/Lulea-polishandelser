@@ -179,3 +179,6 @@ checked_at,source,http_status,kind,item_count,fields,error
 2026-12-09T21:22:48.580204+00:00,vma_all,200,json,0,,
 2026-12-09T21:22:48.580204+00:00,vma_norrbotten,200,json,0,,
 2026-12-09T21:22:48.580204+00:00,sos_inblick_lulea,,,,,HTTP Error 403: Forbidden
+2026-12-10T23:08:38.983339+00:00,vma_all,200,json,0,,
+2026-12-10T23:08:38.983339+00:00,vma_norrbotten,200,json,0,,
+2026-12-10T23:08:38.983339+00:00,sos_inblick_lulea,,,,,HTTP Error 403: Forbidden
