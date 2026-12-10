@@ -14605,32 +14605,35 @@ year,month,geography_group,event_type,event_count
 2026,11,Övertorneå kommun,Trafikbrott,3
 2026,11,Övertorneå kommun,"Trafikolycka,  vilt",1
 2026,11,Övriga Sverige,Trafikolycka,1
+2026,12,Arjeplogs kommun,Trafikkontroll,1
 2026,12,Arvidsjaurs kommun,Trafikkontroll,1
 2026,12,Arvidsjaurs kommun,Trafikolycka,1
 2026,12,Bodens kommun,Misshandel,2
+2026,12,Bodens kommun,Trafikkontroll,2
 2026,12,Bodens kommun,Arbetsplatsolycka,1
 2026,12,Bodens kommun,Rattfylleri,1
 2026,12,Bodens kommun,Stöld,1
-2026,12,Bodens kommun,Trafikkontroll,1
 2026,12,Bodens kommun,"Trafikolycka,  vilt",1
 2026,12,Bodens kommun,Övrigt/oklassificerad,1
 2026,12,Flera kommuner i Norrbotten,Trafikkontroll,9
 2026,12,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",2
-2026,12,Gällivare kommun,Rattfylleri,3
+2026,12,Gällivare kommun,Rattfylleri,4
 2026,12,Gällivare kommun,"Trafikolycka,  vilt",2
 2026,12,Gällivare kommun,Övrigt/oklassificerad,2
 2026,12,Gällivare kommun,Arbetsplatsolycka,1
+2026,12,Gällivare kommun,Trafikkontroll,1
 2026,12,Haparanda kommun,Trafikolycka,2
 2026,12,Haparanda kommun,Olovlig körning,1
+2026,12,Haparanda kommun,"Trafikolycka,  vilt",1
 2026,12,Jokkmokks kommun,Trafikbrott,1
 2026,12,Jokkmokks kommun,"Trafikolycka,  vilt",1
 2026,12,Kalix kommun,Trafikkontroll,2
 2026,12,Kalix kommun,Brand,1
 2026,12,Kalix kommun,Trafikbrott,1
 2026,12,Kalix kommun,"Trafikolycka,  vilt",1
+2026,12,Kiruna kommun,Trafikbrott,2
 2026,12,Kiruna kommun,Brand,1
 2026,12,Kiruna kommun,Rattfylleri,1
-2026,12,Kiruna kommun,Trafikbrott,1
 2026,12,Luleå kommun,Trafikolycka,4
 2026,12,Luleå kommun,Rattfylleri,3
 2026,12,Luleå kommun,Fylleri/LOB,2
@@ -14638,6 +14641,7 @@ year,month,geography_group,event_type,event_count
 2026,12,Luleå kommun,Övrigt/oklassificerad,2
 2026,12,Luleå kommun,Arbetsplatsolycka,1
 2026,12,Luleå kommun,Brand,1
+2026,12,Luleå kommun,Inbrott,1
 2026,12,Luleå kommun,Knivlagen,1
 2026,12,Luleå kommun,Narkotikabrott,1
 2026,12,Luleå kommun,Skadegörelse,1
@@ -14646,4 +14650,6 @@ year,month,geography_group,event_type,event_count
 2026,12,Luleå kommun,Trafikkontroll,1
 2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",12
 2026,12,Pajala kommun,Trafikolycka,1
+2026,12,Piteå kommun,Olaga hot,1
+2026,12,Piteå kommun,Rattfylleri,1
 2026,12,Älvsbyns kommun,Brand,1
