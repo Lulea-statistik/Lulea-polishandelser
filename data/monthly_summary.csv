@@ -11362,9 +11362,10 @@ year,month,geography_group,type_original,event_count
 2026,12,Arvidsjaurs kommun,Trafikolycka,1
 2026,12,Bodens kommun,Arbetsplatsolycka,1
 2026,12,Bodens kommun,Stöld,1
-2026,12,Flera kommuner i Norrbotten,Trafikkontroll,9
+2026,12,Bodens kommun,Trafikolycka,1
+2026,12,Flera kommuner i Norrbotten,Trafikkontroll,11
 2026,12,Flera kommuner i Norrbotten,Sammanfattning natt,6
-2026,12,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",2
+2026,12,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",3
 2026,12,Flera kommuner i Norrbotten,Sammanfattning dag,1
 2026,12,Gällivare kommun,Rattfylleri,3
 2026,12,Gällivare kommun,Arbetsplatsolycka,1
@@ -11373,18 +11374,21 @@ year,month,geography_group,type_original,event_count
 2026,12,Jokkmokks kommun,Sammanfattning natt,1
 2026,12,Kalix kommun,Brand,1
 2026,12,Kalix kommun,Trafikkontroll,1
-2026,12,Luleå kommun,Trafikolycka,4
+2026,12,Kiruna kommun,"Motorfordon,  anträffat stulet",1
+2026,12,Luleå kommun,Trafikolycka,5
+2026,12,Luleå kommun,Rattfylleri,3
+2026,12,Luleå kommun,Arbetsplatsolycka,2
+2026,12,Luleå kommun,Brand,2
 2026,12,Luleå kommun,Misshandel,2
-2026,12,Luleå kommun,Rattfylleri,2
-2026,12,Luleå kommun,Arbetsplatsolycka,1
-2026,12,Luleå kommun,Brand,1
 2026,12,Luleå kommun,Inbrott,1
 2026,12,Luleå kommun,Sammanfattning natt,1
 2026,12,Luleå kommun,Skadegörelse,1
 2026,12,Luleå kommun,Stöld,1
-2026,12,"Norrbotten, okänd kommun",Sammanfattning natt,1
+2026,12,"Norrbotten, okänd kommun",Sammanfattning natt,2
 2026,12,Pajala kommun,Trafikolycka,1
 2026,12,Piteå kommun,Olaga hot,1
 2026,12,Piteå kommun,Rattfylleri,1
 2026,12,Piteå kommun,Sammanfattning natt,1
+2026,12,Piteå kommun,Trafikolycka,1
 2026,12,Älvsbyns kommun,Brand,1
+2026,12,Övertorneå kommun,Trafikolycka,1

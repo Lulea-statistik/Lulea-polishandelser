@@ -6922,12 +6922,13 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Kiruna kommun,Brand,1
 2026,12,Kiruna kommun,Rattfylleri,1
 2026,12,Luleå kommun,Fylleri/LOB,2
+2026,12,Luleå kommun,Rattfylleri,2
 2026,12,Luleå kommun,Övrigt/oklassificerad,2
 2026,12,Luleå kommun,Knivlagen,1
 2026,12,Luleå kommun,Narkotikabrott,1
 2026,12,Luleå kommun,Olovlig körning,1
-2026,12,Luleå kommun,Rattfylleri,1
 2026,12,Luleå kommun,Trafikbrott,1
 2026,12,Luleå kommun,Trafikkontroll,1
-2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",12
+2026,12,Luleå kommun,Trafikolycka,1
+2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",14
 2026,12,Piteå kommun,Rattfylleri,1
