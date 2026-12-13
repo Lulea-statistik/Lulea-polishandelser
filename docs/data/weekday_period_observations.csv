@@ -13837,7 +13837,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,3,0,35
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,4,0,37
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,5,0,26
-2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,6,0,22
+2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,6,0,23
 2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",0,0,4
 2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",1,0,3
 2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",2,0,6
@@ -13903,7 +13903,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",2,0,2
 2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",3,0,2
 2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",5,0,1
-2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",6,0,1
+2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",6,0,2
 2026,Gällivare kommun,Händelse,,Övrigt,2,0,1
 2026,Gällivare kommun,Händelse,,Övrigt/oklassificerad,3,0,1
 2026,Gällivare kommun,Händelse,,Övrigt/oklassificerad,4,0,1
@@ -14000,6 +14000,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Haparanda kommun,Händelse,Natt,Trafikkontroll,2,1,1
 2026,Haparanda kommun,Händelse,Natt,Trafikolycka,2,1,1
 2026,Haparanda kommun,Händelse,Natt,Trafikolycka,5,1,1
+2026,Haparanda kommun,Händelse,Natt,Trafikolycka,6,1,1
 2026,Haparanda kommun,Händelse,Natt,"Trafikolycka,  vilt",3,1,1
 2026,Haparanda kommun,Händelse,Natt,"Trafikolycka,  vilt",6,1,1
 2026,Haparanda kommun,Händelse,Natt,Övrigt/oklassificerad,5,1,1
@@ -14382,7 +14383,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Trafikolycka,3,0,13
 2026,Luleå kommun,Händelse,,Trafikolycka,4,0,12
 2026,Luleå kommun,Händelse,,Trafikolycka,5,0,3
-2026,Luleå kommun,Händelse,,Trafikolycka,6,0,4
+2026,Luleå kommun,Händelse,,Trafikolycka,6,0,5
 2026,Luleå kommun,Händelse,,"Trafikolycka,  personskada",2,0,1
 2026,Luleå kommun,Händelse,,"Trafikolycka,  singel",0,0,1
 2026,Luleå kommun,Händelse,,"Trafikolycka,  singel",1,0,1
@@ -14400,7 +14401,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,"Trafikolycka, vilt",1,0,2
 2026,Luleå kommun,Händelse,,"Trafikolycka, vilt",2,0,2
 2026,Luleå kommun,Händelse,,"Trafikolycka, vilt",5,0,3
-2026,Luleå kommun,Händelse,,"Trafikolycka, vilt",6,0,1
+2026,Luleå kommun,Händelse,,"Trafikolycka, vilt",6,0,2
 2026,Luleå kommun,Händelse,,Uppdatering,3,0,1
 2026,Luleå kommun,Händelse,,Upphittat föremål,1,0,1
 2026,Luleå kommun,Händelse,,Vapenlagen,4,0,1
@@ -14457,7 +14458,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,Natt,Rattfylleri,3,1,2
 2026,Luleå kommun,Händelse,Natt,Rattfylleri,4,1,1
 2026,Luleå kommun,Händelse,Natt,Rattfylleri,5,1,6
-2026,Luleå kommun,Händelse,Natt,Rattfylleri,6,1,6
+2026,Luleå kommun,Händelse,Natt,Rattfylleri,6,1,7
 2026,Luleå kommun,Händelse,Natt,Rån,2,1,1
 2026,Luleå kommun,Händelse,Natt,Rån,4,1,1
 2026,Luleå kommun,Händelse,Natt,Rån,6,1,1
@@ -14597,7 +14598,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Piteå kommun,Händelse,,"Motorfordon,  stöld",1,0,1
 2026,Piteå kommun,Händelse,,Narkotikabrott,3,0,2
 2026,Piteå kommun,Händelse,,Narkotikabrott,4,0,2
-2026,Piteå kommun,Händelse,,Narkotikabrott,6,0,1
+2026,Piteå kommun,Händelse,,Narkotikabrott,6,0,2
 2026,Piteå kommun,Händelse,,Ofredande/förargelse,1,0,1
 2026,Piteå kommun,Händelse,,Olaga hot,0,0,1
 2026,Piteå kommun,Händelse,,Olaga hot,3,0,1
