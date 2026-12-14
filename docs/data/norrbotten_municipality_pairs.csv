@@ -233,9 +233,9 @@ year,municipality_combination,municipalities,event_count
 2025,Kalix + Luleå,Kalix|Luleå,1
 2025,Kalix + Överkalix,Kalix|Överkalix,1
 2025,Kiruna + Älvsbyn,Kiruna|Älvsbyn,1
-2026,Fler än två / otydlig kombination,,251
+2026,Fler än två / otydlig kombination,,252
 2026,Boden + Luleå,Boden|Luleå,29
-2026,Luleå + Piteå,Luleå|Piteå,17
+2026,Luleå + Piteå,Luleå|Piteå,18
 2026,Kiruna + Luleå,Kiruna|Luleå,8
 2026,Boden + Kiruna,Boden|Kiruna,7
 2026,Boden + Piteå,Boden|Piteå,7
@@ -243,11 +243,11 @@ year,municipality_combination,municipalities,event_count
 2026,Boden + Kalix,Boden|Kalix,4
 2026,Gällivare + Luleå,Gällivare|Luleå,4
 2026,Gällivare + Piteå,Gällivare|Piteå,4
+2026,Boden + Gällivare,Boden|Gällivare,3
 2026,Boden + Övertorneå,Boden|Övertorneå,3
 2026,Arvidsjaur + Boden,Arvidsjaur|Boden,2
 2026,Arvidsjaur + Luleå,Arvidsjaur|Luleå,2
 2026,Arvidsjaur + Piteå,Arvidsjaur|Piteå,2
-2026,Boden + Gällivare,Boden|Gällivare,2
 2026,Gällivare + Kalix,Gällivare|Kalix,2
 2026,Gällivare + Kiruna,Gällivare|Kiruna,2
 2026,Gällivare + Älvsbyn,Gällivare|Älvsbyn,2
