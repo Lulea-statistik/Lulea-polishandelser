@@ -13833,7 +13833,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,1,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,5,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,0,0,47
-2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,1,0,38
+2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,1,0,39
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,2,0,38
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,3,0,35
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,4,0,37
@@ -14133,7 +14133,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Kiruna kommun,Händelse,,Arbetsplatsolycka,4,0,1
 2026,Kiruna kommun,Händelse,,Bedrägeri,2,0,1
 2026,Kiruna kommun,Händelse,,Brand,0,0,1
-2026,Kiruna kommun,Händelse,,Brand,1,0,1
+2026,Kiruna kommun,Händelse,,Brand,1,0,2
 2026,Kiruna kommun,Händelse,,Brand,2,0,1
 2026,Kiruna kommun,Händelse,,Brand,5,0,1
 2026,Kiruna kommun,Händelse,,Bråk,4,0,1
@@ -14146,6 +14146,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Kiruna kommun,Händelse,,Fjällräddning,4,0,2
 2026,Kiruna kommun,Händelse,,Fjällräddning,5,0,1
 2026,Kiruna kommun,Händelse,,Fjällräddning,6,0,1
+2026,Kiruna kommun,Händelse,,Fylleri,1,0,1
 2026,Kiruna kommun,Händelse,,Fylleri,4,0,1
 2026,Kiruna kommun,Händelse,,Försvunnen person,0,0,1
 2026,Kiruna kommun,Händelse,,Försvunnen person,4,0,2
@@ -14382,7 +14383,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Trafikkontroll,5,0,1
 2026,Luleå kommun,Händelse,,Trafikkontroll,6,0,2
 2026,Luleå kommun,Händelse,,Trafikolycka,0,0,17
-2026,Luleå kommun,Händelse,,Trafikolycka,1,0,13
+2026,Luleå kommun,Händelse,,Trafikolycka,1,0,14
 2026,Luleå kommun,Händelse,,Trafikolycka,2,0,15
 2026,Luleå kommun,Händelse,,Trafikolycka,3,0,13
 2026,Luleå kommun,Händelse,,Trafikolycka,4,0,12
@@ -14520,7 +14521,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,"Norrbotten, okänd kommun",Händelse,,Trafikkontroll,3,0,1
 2026,"Norrbotten, okänd kommun",Händelse,,Trafikkontroll,6,0,1
 2026,"Norrbotten, okänd kommun",Händelse,,"Trafikolycka, vilt",0,0,17
-2026,"Norrbotten, okänd kommun",Händelse,,"Trafikolycka, vilt",1,0,18
+2026,"Norrbotten, okänd kommun",Händelse,,"Trafikolycka, vilt",1,0,21
 2026,"Norrbotten, okänd kommun",Händelse,,"Trafikolycka, vilt",2,0,16
 2026,"Norrbotten, okänd kommun",Händelse,,"Trafikolycka, vilt",3,0,24
 2026,"Norrbotten, okänd kommun",Händelse,,"Trafikolycka, vilt",4,0,15
@@ -14635,7 +14636,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Piteå kommun,Händelse,,Trafikkontroll,4,0,1
 2026,Piteå kommun,Händelse,,Trafikkontroll,5,0,1
 2026,Piteå kommun,Händelse,,Trafikolycka,0,0,3
-2026,Piteå kommun,Händelse,,Trafikolycka,1,0,9
+2026,Piteå kommun,Händelse,,Trafikolycka,1,0,10
 2026,Piteå kommun,Händelse,,Trafikolycka,2,0,9
 2026,Piteå kommun,Händelse,,Trafikolycka,3,0,5
 2026,Piteå kommun,Händelse,,Trafikolycka,4,0,3
