@@ -6909,10 +6909,10 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Bodens kommun,Rattfylleri,1
 2026,12,Bodens kommun,"Trafikolycka,  vilt",1
 2026,12,Bodens kommun,Övrigt/oklassificerad,1
+2026,12,Gällivare kommun,Rattfylleri,2
 2026,12,Gällivare kommun,"Trafikolycka, vilt",2
 2026,12,Gällivare kommun,Övrigt/oklassificerad,2
 2026,12,Gällivare kommun,Brand,1
-2026,12,Gällivare kommun,Rattfylleri,1
 2026,12,Gällivare kommun,Trafikkontroll,1
 2026,12,Gällivare kommun,"Trafikolycka,  vilt",1
 2026,12,Haparanda kommun,"Trafikolycka,  vilt",2
@@ -6924,23 +6924,23 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Kalix kommun,Trafikkontroll,2
 2026,12,Kalix kommun,"Trafikolycka,  vilt",2
 2026,12,Kalix kommun,Trafikbrott,1
+2026,12,Kiruna kommun,Arbetsplatsolycka,2
 2026,12,Kiruna kommun,Rattfylleri,2
 2026,12,Kiruna kommun,Trafikbrott,2
-2026,12,Kiruna kommun,Arbetsplatsolycka,1
 2026,12,Kiruna kommun,Brand,1
 2026,12,Kiruna kommun,"Trafikolycka, vilt",1
-2026,12,Luleå kommun,Fylleri/LOB,3
+2026,12,Luleå kommun,Fylleri/LOB,4
 2026,12,Luleå kommun,Misshandel,3
 2026,12,Luleå kommun,Rattfylleri,3
+2026,12,Luleå kommun,Trafikkontroll,2
 2026,12,Luleå kommun,Trafikolycka,2
 2026,12,Luleå kommun,Övrigt/oklassificerad,2
 2026,12,Luleå kommun,Knivlagen,1
 2026,12,Luleå kommun,Narkotikabrott,1
 2026,12,Luleå kommun,Olovlig körning,1
 2026,12,Luleå kommun,Trafikbrott,1
-2026,12,Luleå kommun,Trafikkontroll,1
 2026,12,Luleå kommun,"Trafikolycka, vilt",1
-2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",17
+2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",22
 2026,12,Piteå kommun,Rattfylleri,1
 2026,12,Piteå kommun,Trafikbrott,1
 2026,12,Överkalix kommun,"Trafikolycka, vilt",1
