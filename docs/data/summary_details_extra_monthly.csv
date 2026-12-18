@@ -6784,7 +6784,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,11,Överkalix kommun,"Trafikolycka,  vilt",2
 2026,11,Övertorneå kommun,Trafikbrott,1
 2026,11,Övertorneå kommun,"Trafikolycka,  vilt",1
-2026,12,Arjeplogs kommun,Övrigt/oklassificerad,1
+2026,12,Arjeplogs kommun,Övrigt/oklassificerad,2
 2026,12,Arvidsjaurs kommun,Trafikkontroll,2
 2026,12,Arvidsjaurs kommun,"Trafikolycka, vilt",1
 2026,12,Bodens kommun,Trafikkontroll,3
@@ -6804,6 +6804,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Jokkmokks kommun,Trafikbrott,1
 2026,12,Jokkmokks kommun,Trafikkontroll,1
 2026,12,Jokkmokks kommun,"Trafikolycka,  vilt",1
+2026,12,Jokkmokks kommun,Övrigt/oklassificerad,1
 2026,12,Kalix kommun,Trafikkontroll,2
 2026,12,Kalix kommun,"Trafikolycka,  vilt",2
 2026,12,Kalix kommun,Trafikbrott,1
@@ -6812,7 +6813,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Kiruna kommun,Trafikbrott,2
 2026,12,Kiruna kommun,Brand,1
 2026,12,Kiruna kommun,"Trafikolycka, vilt",1
-2026,12,Luleå kommun,Fylleri/LOB,4
+2026,12,Luleå kommun,Fylleri/LOB,6
 2026,12,Luleå kommun,Misshandel,3
 2026,12,Luleå kommun,Rattfylleri,2
 2026,12,Luleå kommun,Trafikkontroll,2
