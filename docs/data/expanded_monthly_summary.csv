@@ -14620,8 +14620,9 @@ year,month,geography_group,event_type,event_count
 2026,12,Bodens kommun,Övrigt/oklassificerad,1
 2026,12,Flera kommuner i Norrbotten,Trafikkontroll,17
 2026,12,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",3
+2026,12,Flera kommuner i Norrbotten,Djur,1
 2026,12,Flera kommuner i Norrbotten,Övrigt,1
-2026,12,Gällivare kommun,Rattfylleri,5
+2026,12,Gällivare kommun,Rattfylleri,6
 2026,12,Gällivare kommun,Trafikolycka,2
 2026,12,Gällivare kommun,"Trafikolycka,  vilt",2
 2026,12,Gällivare kommun,"Trafikolycka, vilt",2
@@ -14647,10 +14648,11 @@ year,month,geography_group,event_type,event_count
 2026,12,Kiruna kommun,Trafikbrott,2
 2026,12,Kiruna kommun,Fylleri,1
 2026,12,Kiruna kommun,"Motorfordon,  anträffat stulet",1
+2026,12,Kiruna kommun,Stöld,1
 2026,12,Kiruna kommun,"Trafikolycka, vilt",1
 2026,12,Luleå kommun,Trafikolycka,11
+2026,12,Luleå kommun,Rattfylleri,7
 2026,12,Luleå kommun,Fylleri/LOB,6
-2026,12,Luleå kommun,Rattfylleri,6
 2026,12,Luleå kommun,Misshandel,5
 2026,12,Luleå kommun,Stöld,3
 2026,12,Luleå kommun,Arbetsplatsolycka,2
@@ -14665,7 +14667,7 @@ year,month,geography_group,event_type,event_count
 2026,12,Luleå kommun,"Trafikolycka, vilt",1
 2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",22
 2026,12,Pajala kommun,Trafikolycka,1
-2026,12,Piteå kommun,Trafikolycka,3
+2026,12,Piteå kommun,Trafikolycka,4
 2026,12,Piteå kommun,Rattfylleri,2
 2026,12,Piteå kommun,Narkotikabrott,1
 2026,12,Piteå kommun,Olaga hot,1

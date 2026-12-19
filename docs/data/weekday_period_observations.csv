@@ -13827,6 +13827,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Bodens kommun,Händelse,Natt,"Trafikolycka,  vilt",1,1,3
 2026,Bodens kommun,Händelse,Natt,"Trafikolycka,  vilt",3,1,3
 2026,Bodens kommun,Händelse,Natt,Övrigt/oklassificerad,6,1,1
+2026,Flera kommuner i Norrbotten,Händelse,,Djur,5,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Olovlig körning,0,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Rattfylleri,4,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Stöld,0,0,1
@@ -13876,6 +13877,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Gällivare kommun,Händelse,,Olovlig körning,1,0,1
 2026,Gällivare kommun,Händelse,,Rattfylleri,2,0,2
 2026,Gällivare kommun,Händelse,,Rattfylleri,3,0,4
+2026,Gällivare kommun,Händelse,,Rattfylleri,4,0,1
 2026,Gällivare kommun,Händelse,,Rattfylleri,6,0,2
 2026,Gällivare kommun,Händelse,,Skadegörelse,2,0,1
 2026,Gällivare kommun,Händelse,,Stöld,0,0,1
@@ -14258,6 +14260,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Kiruna kommun,Händelse,Natt,Skadegörelse,4,1,2
 2026,Kiruna kommun,Händelse,Natt,Skadegörelse,5,1,1
 2026,Kiruna kommun,Händelse,Natt,Skadegörelse,6,1,4
+2026,Kiruna kommun,Händelse,Natt,Stöld,5,1,1
 2026,Kiruna kommun,Händelse,Natt,Trafikbrott,0,1,1
 2026,Kiruna kommun,Händelse,Natt,Trafikbrott,1,1,2
 2026,Kiruna kommun,Händelse,Natt,Trafikbrott,2,1,2
@@ -14469,7 +14472,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,Natt,Rattfylleri,2,1,3
 2026,Luleå kommun,Händelse,Natt,Rattfylleri,3,1,2
 2026,Luleå kommun,Händelse,Natt,Rattfylleri,4,1,1
-2026,Luleå kommun,Händelse,Natt,Rattfylleri,5,1,6
+2026,Luleå kommun,Händelse,Natt,Rattfylleri,5,1,7
 2026,Luleå kommun,Händelse,Natt,Rattfylleri,6,1,7
 2026,Luleå kommun,Händelse,Natt,Rån,2,1,1
 2026,Luleå kommun,Händelse,Natt,Rån,4,1,1
@@ -14646,7 +14649,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Piteå kommun,Händelse,,Trafikolycka,1,0,10
 2026,Piteå kommun,Händelse,,Trafikolycka,2,0,10
 2026,Piteå kommun,Händelse,,Trafikolycka,3,0,5
-2026,Piteå kommun,Händelse,,Trafikolycka,4,0,3
+2026,Piteå kommun,Händelse,,Trafikolycka,4,0,4
 2026,Piteå kommun,Händelse,,Trafikolycka,5,0,2
 2026,Piteå kommun,Händelse,,Trafikolycka,6,0,2
 2026,Piteå kommun,Händelse,,"Trafikolycka,  singel",0,0,1
