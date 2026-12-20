@@ -1,6 +1,6 @@
 {
   "format": "raw-jsonl-year-month-chunks-v2",
-  "partition_record_count": 110338,
+  "partition_record_count": 110838,
   "partition_count": 22,
   "raw_source_rows_on_first_migration": 72838,
   "legacy_sha256": "712b7ccff3151747ecffc7849ddd386a1efba46bbe5a09eba0207a89ed6ac0fd",
@@ -78,20 +78,20 @@
       "sha256": "e70de4c0623aa5c2d64d21f38bbdaface9ba4cf7b6d3eef5e6054d255e8fada8"
     },
     "2026-09": {
-      "records": 22231,
-      "sha256": "8fae684ac717e73586a37de6c610676746c3b27bbe6692dde66dc760f68c18c5"
+      "records": 22337,
+      "sha256": "f916052e02372133a306349c627afc8353944d5a900dba549021fd15f7ec9f9c"
     },
     "2026-10": {
-      "records": 14378,
-      "sha256": "d55d12b4e40140f5b974f01b7a8d9937d2a3066bc7514d68525263786791c5b8"
+      "records": 14518,
+      "sha256": "7d844be1b0ba1d8d46a157517505027aa20f48f0f4d38a3e65c1d0f9094e507b"
     },
     "2026-11": {
-      "records": 6215,
-      "sha256": "9e783ec3809aebc9cd465b971aef1ab23c7940aa98c2ff0ee40ddd9f0525f5b1"
+      "records": 6367,
+      "sha256": "381aa52dc557122690fca0a0230438c69e51e4cef9c23c7e6cf037d6843b9955"
     },
     "2026-12": {
-      "records": 997,
-      "sha256": "49bf94ecc42af19553e060a110bc16473d89f9cbcd6b1d3dcdf546ebf9fa3039"
+      "records": 1099,
+      "sha256": "804fe59f63e2ff9857744824be0b743b57cdce93c083a88b71463b2507761760"
     }
   }
 }
