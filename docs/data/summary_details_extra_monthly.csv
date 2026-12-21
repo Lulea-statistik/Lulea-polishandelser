@@ -6787,7 +6787,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Arjeplogs kommun,Övrigt/oklassificerad,2
 2026,12,Arvidsjaurs kommun,Trafikkontroll,2
 2026,12,Arvidsjaurs kommun,"Trafikolycka, vilt",1
-2026,12,Bodens kommun,Trafikkontroll,3
+2026,12,Bodens kommun,Trafikkontroll,4
 2026,12,Bodens kommun,Misshandel,2
 2026,12,Bodens kommun,Rattfylleri,1
 2026,12,Bodens kommun,Trafikbrott,1
@@ -6828,4 +6828,6 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Luleå kommun,"Trafikolycka, vilt",1
 2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",23
 2026,12,Piteå kommun,Trafikbrott,2
+2026,12,Piteå kommun,"Trafikolycka,  vilt",1
+2026,12,Överkalix kommun,"Trafikolycka,  vilt",1
 2026,12,Överkalix kommun,"Trafikolycka, vilt",1
