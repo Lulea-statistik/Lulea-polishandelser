@@ -13761,7 +13761,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Bodens kommun,Händelse,,Trafikkontroll,4,0,5
 2026,Bodens kommun,Händelse,,Trafikkontroll,5,0,1
 2026,Bodens kommun,Händelse,,Trafikkontroll,6,0,1
-2026,Bodens kommun,Händelse,,Trafikolycka,0,0,4
+2026,Bodens kommun,Händelse,,Trafikolycka,0,0,5
 2026,Bodens kommun,Händelse,,Trafikolycka,1,0,1
 2026,Bodens kommun,Händelse,,Trafikolycka,2,0,5
 2026,Bodens kommun,Händelse,,Trafikolycka,3,0,3
@@ -13834,14 +13834,14 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Flera kommuner i Norrbotten,Händelse,,Stöld,4,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,1,0,1
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikbrott,5,0,1
-2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,0,0,47
+2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,0,0,49
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,1,0,39
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,2,0,39
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,3,0,36
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,4,0,37
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,5,0,26
 2026,Flera kommuner i Norrbotten,Händelse,,Trafikkontroll,6,0,24
-2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",0,0,4
+2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",0,0,5
 2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",1,0,3
 2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",2,0,6
 2026,Flera kommuner i Norrbotten,Händelse,,"Trafikolycka,  vilt",3,0,5
@@ -13882,6 +13882,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Gällivare kommun,Händelse,,Skadegörelse,2,0,1
 2026,Gällivare kommun,Händelse,,Stöld,0,0,1
 2026,Gällivare kommun,Händelse,,Stöld/inbrott,3,0,1
+2026,Gällivare kommun,Händelse,,Trafikbrott,0,0,1
 2026,Gällivare kommun,Händelse,,Trafikbrott,2,0,1
 2026,Gällivare kommun,Händelse,,Trafikbrott,3,0,1
 2026,Gällivare kommun,Händelse,,Trafikbrott,4,0,2
@@ -13952,6 +13953,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Gällivare kommun,Händelse,Natt,Trafikolycka,1,1,1
 2026,Gällivare kommun,Händelse,Natt,Trafikolycka,2,1,1
 2026,Gällivare kommun,Händelse,Natt,Trafikolycka,5,1,2
+2026,Gällivare kommun,Händelse,Natt,"Trafikolycka,  vilt",1,1,1
 2026,Gällivare kommun,Händelse,Natt,"Trafikolycka,  vilt",3,1,1
 2026,Gällivare kommun,Händelse,Natt,"Trafikolycka,  vilt",4,1,4
 2026,Gällivare kommun,Händelse,Natt,Våld/hot mot tjänsteman,6,1,1
@@ -13985,6 +13987,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Haparanda kommun,Händelse,,"Trafikolycka, vilt",2,0,1
 2026,Haparanda kommun,Händelse,,Vapenlagen,0,0,1
 2026,Haparanda kommun,Händelse,,Våld/hot mot tjänsteman,6,0,1
+2026,Haparanda kommun,Händelse,Natt,Brand,1,1,1
 2026,Haparanda kommun,Händelse,Natt,Brand,6,1,1
 2026,Haparanda kommun,Händelse,Natt,Inbrott,4,1,1
 2026,Haparanda kommun,Händelse,Natt,Misshandel,1,1,1
@@ -14300,7 +14303,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,,Bedrägeri,1,0,1
 2026,Luleå kommun,Händelse,,Bedrägeri,4,0,1
 2026,Luleå kommun,Händelse,,Brand,0,0,2
-2026,Luleå kommun,Händelse,,Brand,1,0,2
+2026,Luleå kommun,Händelse,,Brand,1,0,3
 2026,Luleå kommun,Händelse,,Brand,2,0,4
 2026,Luleå kommun,Händelse,,Brand,3,0,3
 2026,Luleå kommun,Händelse,,Brand,4,0,5
@@ -14588,6 +14591,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Pajala kommun,Händelse,Natt,Trafikbrott,6,1,1
 2026,Pajala kommun,Händelse,Natt,Trafikolycka,0,1,1
 2026,Pajala kommun,Händelse,Natt,Trafikolycka,5,1,1
+2026,Pajala kommun,Händelse,Natt,"Trafikolycka,  vilt",1,1,1
 2026,Piteå kommun,Händelse,,Arbetsplatsolycka,0,0,1
 2026,Piteå kommun,Händelse,,Arbetsplatsolycka,1,0,1
 2026,Piteå kommun,Händelse,,Arbetsplatsolycka,4,0,1
@@ -14642,13 +14646,13 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Piteå kommun,Händelse,,Trafikbrott,6,0,1
 2026,Piteå kommun,Händelse,,Trafikhinder,0,0,1
 2026,Piteå kommun,Händelse,,Trafikkontroll,0,0,2
-2026,Piteå kommun,Händelse,,Trafikkontroll,1,0,3
+2026,Piteå kommun,Händelse,,Trafikkontroll,1,0,4
 2026,Piteå kommun,Händelse,,Trafikkontroll,2,0,2
 2026,Piteå kommun,Händelse,,Trafikkontroll,3,0,2
 2026,Piteå kommun,Händelse,,Trafikkontroll,4,0,1
 2026,Piteå kommun,Händelse,,Trafikkontroll,5,0,1
 2026,Piteå kommun,Händelse,,Trafikolycka,0,0,3
-2026,Piteå kommun,Händelse,,Trafikolycka,1,0,10
+2026,Piteå kommun,Händelse,,Trafikolycka,1,0,11
 2026,Piteå kommun,Händelse,,Trafikolycka,2,0,10
 2026,Piteå kommun,Händelse,,Trafikolycka,3,0,5
 2026,Piteå kommun,Händelse,,Trafikolycka,4,0,4
@@ -14733,6 +14737,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Älvsbyns kommun,Händelse,,Rattfylleri,2,0,1
 2026,Älvsbyns kommun,Händelse,,Rattfylleri,3,0,1
 2026,Älvsbyns kommun,Händelse,,Rattfylleri,6,0,2
+2026,Älvsbyns kommun,Händelse,,Stöld,0,0,1
 2026,Älvsbyns kommun,Händelse,,Trafikbrott,0,0,1
 2026,Älvsbyns kommun,Händelse,,Trafikbrott,1,0,1
 2026,Älvsbyns kommun,Händelse,,Trafikbrott,2,0,1
@@ -14759,7 +14764,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Älvsbyns kommun,Händelse,Natt,Trafikolycka,1,1,1
 2026,Älvsbyns kommun,Händelse,Natt,Trafikolycka,6,1,1
 2026,Älvsbyns kommun,Händelse,Natt,"Trafikolycka,  vilt",0,1,3
-2026,Älvsbyns kommun,Händelse,Natt,"Trafikolycka,  vilt",1,1,1
+2026,Älvsbyns kommun,Händelse,Natt,"Trafikolycka,  vilt",1,1,2
 2026,Älvsbyns kommun,Händelse,Natt,"Trafikolycka,  vilt",2,1,1
 2026,Älvsbyns kommun,Händelse,Natt,Övrigt/oklassificerad,0,1,1
 2026,Överkalix kommun,Händelse,,Rattfylleri,0,0,1
@@ -14775,6 +14780,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Överkalix kommun,Händelse,Natt,Stöld,5,1,1
 2026,Överkalix kommun,Händelse,Natt,Trafikolycka,6,1,1
 2026,Överkalix kommun,Händelse,Natt,"Trafikolycka,  vilt",0,1,4
+2026,Överkalix kommun,Händelse,Natt,"Trafikolycka,  vilt",1,1,1
 2026,Överkalix kommun,Händelse,Natt,"Trafikolycka,  vilt",2,1,1
 2026,Överkalix kommun,Händelse,Natt,"Trafikolycka,  vilt",4,1,1
 2026,Överkalix kommun,Händelse,Natt,"Trafikolycka,  vilt",6,1,1
