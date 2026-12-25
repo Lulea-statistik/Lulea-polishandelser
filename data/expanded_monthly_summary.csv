@@ -14621,7 +14621,7 @@ year,month,geography_group,event_type,event_count
 2026,12,Bodens kommun,Trafikbrott,1
 2026,12,Bodens kommun,"Trafikolycka,  vilt",1
 2026,12,Bodens kommun,Övrigt/oklassificerad,1
-2026,12,Flera kommuner i Norrbotten,Trafikkontroll,23
+2026,12,Flera kommuner i Norrbotten,Trafikkontroll,24
 2026,12,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",5
 2026,12,Flera kommuner i Norrbotten,Djur,1
 2026,12,Flera kommuner i Norrbotten,Övrigt,1
@@ -14644,9 +14644,11 @@ year,month,geography_group,event_type,event_count
 2026,12,Jokkmokks kommun,"Trafikolycka,  vilt",1
 2026,12,Jokkmokks kommun,Övrigt/oklassificerad,1
 2026,12,Kalix kommun,Trafikkontroll,3
+2026,12,Kalix kommun,"Trafikolycka,  vilt",3
 2026,12,Kalix kommun,Trafikbrott,2
-2026,12,Kalix kommun,"Trafikolycka,  vilt",2
 2026,12,Kalix kommun,Brand,1
+2026,12,Kalix kommun,Trafikolycka,1
+2026,12,Kalix kommun,"Trafikolycka, vilt",1
 2026,12,Kiruna kommun,Rattfylleri,4
 2026,12,Kiruna kommun,Trafikbrott,3
 2026,12,Kiruna kommun,Arbetsplatsolycka,2
