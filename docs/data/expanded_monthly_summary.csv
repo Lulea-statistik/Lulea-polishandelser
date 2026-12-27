@@ -14613,22 +14613,23 @@ year,month,geography_group,event_type,event_count
 2026,12,Arvidsjaurs kommun,"Trafikolycka, vilt",1
 2026,12,Bodens kommun,Trafikkontroll,4
 2026,12,Bodens kommun,Misshandel,3
+2026,12,Bodens kommun,Stöld,2
 2026,12,Bodens kommun,Trafikolycka,2
 2026,12,Bodens kommun,Arbetsplatsolycka,1
 2026,12,Bodens kommun,Knivlagen,1
 2026,12,Bodens kommun,Rattfylleri,1
-2026,12,Bodens kommun,Stöld,1
+2026,12,Bodens kommun,Skadegörelse,1
 2026,12,Bodens kommun,Trafikbrott,1
 2026,12,Bodens kommun,"Trafikolycka,  vilt",1
 2026,12,Bodens kommun,Övrigt/oklassificerad,1
-2026,12,Flera kommuner i Norrbotten,Trafikkontroll,25
+2026,12,Flera kommuner i Norrbotten,Trafikkontroll,26
 2026,12,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",5
 2026,12,Flera kommuner i Norrbotten,Djur,1
 2026,12,Flera kommuner i Norrbotten,Övrigt,1
 2026,12,Gällivare kommun,Rattfylleri,6
 2026,12,Gällivare kommun,"Trafikolycka,  vilt",5
-2026,12,Gällivare kommun,Trafikbrott,2
-2026,12,Gällivare kommun,Trafikolycka,2
+2026,12,Gällivare kommun,Trafikbrott,3
+2026,12,Gällivare kommun,Trafikolycka,3
 2026,12,Gällivare kommun,"Trafikolycka, vilt",2
 2026,12,Gällivare kommun,Övrigt/oklassificerad,2
 2026,12,Gällivare kommun,Arbetsplatsolycka,1
@@ -14648,6 +14649,7 @@ year,month,geography_group,event_type,event_count
 2026,12,Kalix kommun,"Trafikolycka,  vilt",3
 2026,12,Kalix kommun,Trafikbrott,2
 2026,12,Kalix kommun,Brand,1
+2026,12,Kalix kommun,Skadegörelse,1
 2026,12,Kalix kommun,Trafikolycka,1
 2026,12,Kalix kommun,"Trafikolycka, vilt",1
 2026,12,Kiruna kommun,Rattfylleri,4
@@ -14657,16 +14659,18 @@ year,month,geography_group,event_type,event_count
 2026,12,Kiruna kommun,Fylleri,2
 2026,12,Kiruna kommun,Misshandel,1
 2026,12,Kiruna kommun,"Motorfordon,  anträffat stulet",1
+2026,12,Kiruna kommun,Skadegörelse,1
 2026,12,Kiruna kommun,Stöld,1
+2026,12,Kiruna kommun,Trafikolycka,1
 2026,12,Kiruna kommun,"Trafikolycka, vilt",1
 2026,12,Luleå kommun,Trafikolycka,12
 2026,12,Luleå kommun,Fylleri/LOB,8
+2026,12,Luleå kommun,Misshandel,8
 2026,12,Luleå kommun,Rattfylleri,7
-2026,12,Luleå kommun,Misshandel,5
-2026,12,Luleå kommun,Brand,3
+2026,12,Luleå kommun,Brand,4
+2026,12,Luleå kommun,Narkotikabrott,3
 2026,12,Luleå kommun,Stöld,3
 2026,12,Luleå kommun,Arbetsplatsolycka,2
-2026,12,Luleå kommun,Narkotikabrott,2
 2026,12,Luleå kommun,Trafikkontroll,2
 2026,12,Luleå kommun,Övrigt/oklassificerad,2
 2026,12,Luleå kommun,Inbrott,1
@@ -14675,17 +14679,18 @@ year,month,geography_group,event_type,event_count
 2026,12,Luleå kommun,Trafikbrott,1
 2026,12,Luleå kommun,"Trafikolycka, vilt",1
 2026,12,"Norrbotten, okänd kommun","Trafikolycka, vilt",26
-2026,12,Pajala kommun,"Trafikolycka,  vilt",2
+2026,12,Pajala kommun,"Trafikolycka,  vilt",3
 2026,12,Pajala kommun,Trafikolycka,1
 2026,12,Piteå kommun,Trafikolycka,5
 2026,12,Piteå kommun,Rattfylleri,2
 2026,12,Piteå kommun,Trafikbrott,2
 2026,12,Piteå kommun,Trafikkontroll,2
+2026,12,Piteå kommun,"Trafikolycka,  vilt",2
 2026,12,Piteå kommun,Misshandel,1
 2026,12,Piteå kommun,Narkotikabrott,1
 2026,12,Piteå kommun,Olaga hot,1
+2026,12,Piteå kommun,Skadegörelse,1
 2026,12,Piteå kommun,Stöld/inbrott,1
-2026,12,Piteå kommun,"Trafikolycka,  vilt",1
 2026,12,Älvsbyns kommun,Brand,1
 2026,12,Älvsbyns kommun,Stöld,1
 2026,12,Älvsbyns kommun,"Trafikolycka,  vilt",1

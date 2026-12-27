@@ -11361,12 +11361,12 @@ year,month,geography_group,type_original,event_count
 2026,12,Arjeplogs kommun,Trafikkontroll,1
 2026,12,Arjeplogs kommun,"Trafikolycka,  vilt",1
 2026,12,Arvidsjaurs kommun,Trafikolycka,1
+2026,12,Bodens kommun,Stöld,2
 2026,12,Bodens kommun,Trafikolycka,2
 2026,12,Bodens kommun,Arbetsplatsolycka,1
 2026,12,Bodens kommun,Knivlagen,1
-2026,12,Bodens kommun,Stöld,1
-2026,12,Flera kommuner i Norrbotten,Trafikkontroll,25
-2026,12,Flera kommuner i Norrbotten,Sammanfattning natt,16
+2026,12,Flera kommuner i Norrbotten,Trafikkontroll,26
+2026,12,Flera kommuner i Norrbotten,Sammanfattning natt,17
 2026,12,Flera kommuner i Norrbotten,"Trafikolycka,  vilt",5
 2026,12,Flera kommuner i Norrbotten,Djur,1
 2026,12,Flera kommuner i Norrbotten,Sammanfattning dag,1
@@ -11389,9 +11389,10 @@ year,month,geography_group,type_original,event_count
 2026,12,Kiruna kommun,"Motorfordon,  anträffat stulet",1
 2026,12,Kiruna kommun,Rattfylleri,1
 2026,12,Kiruna kommun,Sammanfattning natt,1
+2026,12,Kiruna kommun,Trafikolycka,1
 2026,12,Luleå kommun,Trafikolycka,10
+2026,12,Luleå kommun,Brand,4
 2026,12,Luleå kommun,Rattfylleri,4
-2026,12,Luleå kommun,Brand,3
 2026,12,Luleå kommun,Stöld,3
 2026,12,Luleå kommun,Arbetsplatsolycka,2
 2026,12,Luleå kommun,Misshandel,2
@@ -11406,6 +11407,7 @@ year,month,geography_group,type_original,event_count
 2026,12,Piteå kommun,Narkotikabrott,1
 2026,12,Piteå kommun,Olaga hot,1
 2026,12,Piteå kommun,Sammanfattning natt,1
+2026,12,Piteå kommun,Skadegörelse,1
 2026,12,Piteå kommun,Stöld/inbrott,1
 2026,12,Piteå kommun,Trafikkontroll,1
 2026,12,Älvsbyns kommun,Brand,1
