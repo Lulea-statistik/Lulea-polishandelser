@@ -13686,6 +13686,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Arvidsjaurs kommun,Händelse,,"Trafikolycka,  vilt",3,0,1
 2026,Arvidsjaurs kommun,Händelse,,"Trafikolycka,  vilt",5,0,1
 2026,Arvidsjaurs kommun,Händelse,,"Trafikolycka,  vilt",6,0,2
+2026,Arvidsjaurs kommun,Händelse,,"Trafikolycka, vilt",0,0,1
 2026,Arvidsjaurs kommun,Händelse,,"Trafikolycka, vilt",3,0,1
 2026,Arvidsjaurs kommun,Händelse,,"Trafikolycka, vilt",5,0,2
 2026,Arvidsjaurs kommun,Händelse,,Övrigt,3,0,1
@@ -13907,7 +13908,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Gällivare kommun,Händelse,,"Trafikolycka,  vilt",0,0,1
 2026,Gällivare kommun,Händelse,,"Trafikolycka,  vilt",2,0,1
 2026,Gällivare kommun,Händelse,,"Trafikolycka,  vilt",3,0,2
-2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",0,0,4
+2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",0,0,5
 2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",1,0,1
 2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",2,0,3
 2026,Gällivare kommun,Händelse,,"Trafikolycka, vilt",3,0,2
@@ -14040,7 +14041,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka,  vilt",0,0,1
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka,  vilt",2,0,1
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka,  vilt",4,0,1
-2026,Jokkmokks kommun,Händelse,,"Trafikolycka, vilt",0,0,2
+2026,Jokkmokks kommun,Händelse,,"Trafikolycka, vilt",0,0,3
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka, vilt",1,0,1
 2026,Jokkmokks kommun,Händelse,,"Trafikolycka, vilt",4,0,1
 2026,Jokkmokks kommun,Händelse,,Övrigt,3,0,1
@@ -14167,6 +14168,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Kiruna kommun,Händelse,,Fjällräddning,6,0,1
 2026,Kiruna kommun,Händelse,,Fylleri,1,0,2
 2026,Kiruna kommun,Händelse,,Fylleri,4,0,1
+2026,Kiruna kommun,Händelse,,Fylleri/LOB,0,0,1
 2026,Kiruna kommun,Händelse,,Försvunnen person,0,0,1
 2026,Kiruna kommun,Händelse,,Försvunnen person,4,0,2
 2026,Kiruna kommun,Händelse,,Försvunnen person,5,0,1
@@ -14463,7 +14465,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Luleå kommun,Händelse,Natt,Knivlagen,4,1,1
 2026,Luleå kommun,Händelse,Natt,Knivlagen,5,1,2
 2026,Luleå kommun,Händelse,Natt,Knivlagen,6,1,1
-2026,Luleå kommun,Händelse,Natt,Misshandel,0,1,2
+2026,Luleå kommun,Händelse,Natt,Misshandel,0,1,3
 2026,Luleå kommun,Händelse,Natt,Misshandel,1,1,1
 2026,Luleå kommun,Händelse,Natt,Misshandel,2,1,2
 2026,Luleå kommun,Händelse,Natt,Misshandel,3,1,3
@@ -14560,6 +14562,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,"Norrbotten, okänd kommun",Händelse,Natt,Misshandel,5,1,4
 2026,"Norrbotten, okänd kommun",Händelse,Natt,Misshandel,6,1,4
 2026,"Norrbotten, okänd kommun",Händelse,Natt,Narkotikabrott,6,1,1
+2026,"Norrbotten, okänd kommun",Händelse,Natt,Rattfylleri,0,1,1
 2026,"Norrbotten, okänd kommun",Händelse,Natt,Skadegörelse,2,1,1
 2026,"Norrbotten, okänd kommun",Händelse,Natt,Övrigt/oklassificerad,3,1,1
 2026,"Norrbotten, okänd kommun",Icke-händelse,Natt,Lugn sammanfattning,0,1,2
@@ -14572,7 +14575,7 @@ year,geography_group,kind,period,event_type,weekday,time_known,event_count
 2026,Pajala kommun,Händelse,,Försvunnen person,0,0,1
 2026,Pajala kommun,Händelse,,Rattfylleri,1,0,1
 2026,Pajala kommun,Händelse,,Rattfylleri,3,0,1
-2026,Pajala kommun,Händelse,,Rattfylleri,6,0,1
+2026,Pajala kommun,Händelse,,Rattfylleri,6,0,2
 2026,Pajala kommun,Händelse,,Trafikbrott,3,0,1
 2026,Pajala kommun,Händelse,,Trafikkontroll,0,0,1
 2026,Pajala kommun,Händelse,,Trafikkontroll,2,0,1
