@@ -15,9 +15,9 @@ correction_factor_95_low,0.9170380760258134
 correction_factor_95_high,0.9978943229734053
 correction_factor_bootstrap_95_low,0.9283859953461071
 correction_factor_bootstrap_95_high,0.9875629606310877
-all_extracted_subevents,12545.0
+all_extracted_subevents,12550.0
 lulea_extracted_subevents,4114.0
-all_extra_after_dedup,12122.0
+all_extra_after_dedup,12127.0
 lulea_extra_after_dedup,3934.0
 lulea_checked_rows,170.0
 lulea_manual_events,102.0
