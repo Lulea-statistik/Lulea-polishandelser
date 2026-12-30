@@ -6937,6 +6937,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Kiruna kommun,Trafikbrott,4
 2026,12,Kiruna kommun,Rattfylleri,3
 2026,12,Kiruna kommun,Arbetsplatsolycka,2
+2026,12,Kiruna kommun,Övrigt/oklassificerad,2
 2026,12,Kiruna kommun,Brand,1
 2026,12,Kiruna kommun,Fylleri/LOB,1
 2026,12,Kiruna kommun,Skadegörelse,1
@@ -6945,7 +6946,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Kiruna kommun,"Trafikolycka, vilt",1
 2026,12,Luleå kommun,Fylleri/LOB,8
 2026,12,Luleå kommun,Misshandel,7
-2026,12,Luleå kommun,Rattfylleri,4
+2026,12,Luleå kommun,Rattfylleri,5
 2026,12,Luleå kommun,Narkotikabrott,3
 2026,12,Luleå kommun,Trafikkontroll,2
 2026,12,Luleå kommun,Trafikolycka,2
