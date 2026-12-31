@@ -11385,8 +11385,8 @@ year,month,geography_group,type_original,event_count
 2026,12,Kalix kommun,Trafikkontroll,1
 2026,12,Kalix kommun,Trafikolycka,1
 2026,12,Kiruna kommun,Fylleri,2
+2026,12,Kiruna kommun,Misshandel,2
 2026,12,Kiruna kommun,Brand,1
-2026,12,Kiruna kommun,Misshandel,1
 2026,12,Kiruna kommun,"Motorfordon,  anträffat stulet",1
 2026,12,Kiruna kommun,Rattfylleri,1
 2026,12,Kiruna kommun,Sammanfattning natt,1
@@ -11400,7 +11400,7 @@ year,month,geography_group,type_original,event_count
 2026,12,Luleå kommun,Inbrott,1
 2026,12,Luleå kommun,Sammanfattning natt,1
 2026,12,Luleå kommun,Skadegörelse,1
-2026,12,"Norrbotten, okänd kommun",Sammanfattning natt,5
+2026,12,"Norrbotten, okänd kommun",Sammanfattning natt,6
 2026,12,Pajala kommun,Rattfylleri,1
 2026,12,Pajala kommun,Sammanfattning natt,1
 2026,12,Pajala kommun,Trafikolycka,1
@@ -11412,6 +11412,8 @@ year,month,geography_group,type_original,event_count
 2026,12,Piteå kommun,Sammanfattning natt,1
 2026,12,Piteå kommun,Skadegörelse,1
 2026,12,Piteå kommun,Stöld/inbrott,1
+2026,12,Piteå kommun,Övrigt,1
 2026,12,Älvsbyns kommun,Brand,1
 2026,12,Älvsbyns kommun,Stöld,1
+2026,12,Övertorneå kommun,Mord/dråp,1
 2026,12,Övertorneå kommun,Trafikolycka,1

@@ -6815,6 +6815,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Kalix kommun,"Trafikolycka,  vilt",3
 2026,12,Kalix kommun,Trafikbrott,2
 2026,12,Kalix kommun,Trafikkontroll,2
+2026,12,Kalix kommun,Misshandel,1
 2026,12,Kalix kommun,Skadegörelse,1
 2026,12,Kalix kommun,"Trafikolycka, vilt",1
 2026,12,Kiruna kommun,Trafikbrott,4
@@ -6826,6 +6827,7 @@ year,month,geography_group,event_type_extracted,event_count
 2026,12,Kiruna kommun,Skadegörelse,1
 2026,12,Kiruna kommun,Stöld,1
 2026,12,Kiruna kommun,Trafikkontroll,1
+2026,12,Kiruna kommun,Trafikolycka,1
 2026,12,Kiruna kommun,"Trafikolycka, vilt",1
 2026,12,Luleå kommun,Fylleri/LOB,8
 2026,12,Luleå kommun,Misshandel,7
