@@ -1,6 +1,4 @@
 event_id	date	content	extracted_count	parser_lulea_count	manual_count	manual_lulea_count	current_correct_count	current_false_positive_count	current_missed_count	qa_note
-184797	2021-01-07	"<p>Kl 00:00-07:00, det har varit en natt med relativt låg arbetsbelastning. Polisen har kontrollerat ett antal personer och fordon som inte resulterat i någon brottsmisstanke. </p>
-<p>Tre viltolyckor har anmälts till polisen under natten. På riksväg 94 i Pålsträsk (Älvsbyn), i Holmfors (Boden) och på E45 strax norr om Jokkmokk. Inga personskador har rapporterats.</p>"	3	0	3.0	0.0	2.0	1.0	1.0	00:00 är rapportperiod; tre viltolyckor anges explicit och missas.
 204291	2021-07-08	"<p>Det har varit en natt med normal arbetsbelastning. En person har omhändertagits för fylleri. Polisen har även utfört ett flertal kontroller av personer och fordon som inte resulterat i någon brottsmisstanke.</p>
 <p>Här följer ett urval av nattens händelser:</p>
 <p>03:48 Misshandel, Piteå<br />Samtal inkommer från en person, en man, i Piteå som uppger att han blivit misshandlad av en man tidigare. Polis beordras till adressen inringaren befinner sig på, förhör hålls och anmälan ska upprättas.</p>

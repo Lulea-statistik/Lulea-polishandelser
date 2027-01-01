@@ -1,12 +1,12 @@
 # Validering av sammanfattningsparser
 
 - Stickprov: **200** sammanfattningar.
-- Fullständigt manuellt kontrollerade rader: **170**.
-- Precision: **93.1 %** (95 % Wilson 90.3 %–95.1 %).
-- Täckningsgrad/recall: **97.4 %** (95 % Wilson 95.3 %–98.5 %).
-- Korrigeringsfaktor för extraherat antal: **0.956** (konservativt Wilson-baserat intervall 0.917–0.998; bootstrap på sammanfattningsnivå 0.928–0.988).
-- Luleå: manuellt räknade underhändelser/parserträffar i kontrollerade rader: **102/138**, faktor **0.739** (bootstrap 95 % 0.636–0.842).
-- Luleå, extra sammanfattningshändelser efter deduplicering: observerat **3935**; indikativt korrigerat **2908** (bootstrap 95 % cirka **2502–3312**).
+- Fullständigt manuellt kontrollerade rader: **157**.
+- Precision: **93.5 %** (95 % Wilson 90.6 %–95.5 %).
+- Täckningsgrad/recall: **97.4 %** (95 % Wilson 95.2 %–98.6 %).
+- Korrigeringsfaktor för extraherat antal: **0.960** (konservativt Wilson-baserat intervall 0.919–1.003; bootstrap på sammanfattningsnivå 0.928–0.994).
+- Luleå: manuellt räknade underhändelser/parserträffar i kontrollerade rader: **95/130**, faktor **0.731** (bootstrap 95 % 0.624–0.836).
+- Luleå, extra sammanfattningshändelser efter deduplicering: observerat **3938**; indikativt korrigerat **2878** (bootstrap 95 % cirka **2457–3292**).
 
 ## Tolkning
 
