@@ -6,7 +6,7 @@
 - Täckningsgrad/recall: **97.4 %** (95 % Wilson 95.2 %–98.6 %).
 - Korrigeringsfaktor för extraherat antal: **0.960** (konservativt Wilson-baserat intervall 0.919–1.003; bootstrap på sammanfattningsnivå 0.928–0.994).
 - Luleå: manuellt räknade underhändelser/parserträffar i kontrollerade rader: **95/130**, faktor **0.731** (bootstrap 95 % 0.624–0.836).
-- Luleå, extra sammanfattningshändelser efter deduplicering: observerat **3938**; indikativt korrigerat **2878** (bootstrap 95 % cirka **2457–3292**).
+- Luleå, extra sammanfattningshändelser efter deduplicering: observerat **3939**; indikativt korrigerat **2878** (bootstrap 95 % cirka **2457–3293**).
 
 ## Tolkning
 

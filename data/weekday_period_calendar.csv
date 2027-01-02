@@ -7455,3 +7455,6 @@ date,year,weekday,geography_group,period,event_count,quiet_count,status
 2027-01-01,2027,4,Kiruna kommun,Natt,1,0,Händelse
 2027-01-01,2027,4,Luleå kommun,Natt,3,0,Händelse
 2027-01-01,2027,4,Piteå kommun,Natt,1,0,Händelse
+2027-01-02,2027,5,Arjeplogs kommun,Natt,1,0,Händelse
+2027-01-02,2027,5,Kiruna kommun,Natt,1,0,Händelse
+2027-01-02,2027,5,Luleå kommun,Natt,1,0,Händelse
